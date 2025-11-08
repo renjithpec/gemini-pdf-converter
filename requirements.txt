@@ -1,0 +1,4 @@
+# List of required Python packages for your app
+Flask
+playwright
+gunicorn  # A production-ready WSGI server used by Render/Heroku

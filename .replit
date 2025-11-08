@@ -1,0 +1,15 @@
+# .replit
+language = "python3"
+run = "gunicorn app:app"
+
+# Tells Replit what to do when you hit "Deploy"
+[deployment]
+run = ["gunicorn", "app:app"]
+
+# Tells Replit the build steps to run first
+[build]
+command = "pip install -r requirements.txt && playwright install --with-deps"
+
+# Tells Replit to use the nix configuration
+[nix]
+channel = "stable-23.11"
